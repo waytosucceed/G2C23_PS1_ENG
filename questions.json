@@ -1,0 +1,183 @@
+{
+  "heading": "Pronouns (Personal and Possessive)",
+  "topics": [
+    {
+      "heading": "Pronouns (Personal and Possessive)",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": "___ love to play in the park.",
+    "options": [{ "text": "We" }, { "text": "Us" }, { "text": "Our" }],
+    "answer": 0
+  },
+  {
+    "questionNo": 2,
+    "question": "The red crayon is ___.",
+    "options": [{ "text": "my" }, { "text": "mine" }, { "text": "me" }],
+    "answer": 1
+  },
+  {
+    "questionNo": 3,
+    "question": "___ is a good dog.",
+    "options": [{ "text": "It" }, { "text": "Its" }],
+    "answer": 0
+  },
+  {
+    "questionNo": 4,
+    "question": "___ are going to the zoo.",
+    "options": [{ "text": "They" }, { "text": "Them" }, { "text": "Their" }],
+    "answer": 0
+  },
+  {
+    "questionNo": 5,
+    "question": "This is ___ favourite toy.",
+    "options": [{ "text": "him" }, { "text": "his" }],
+    "answer": 1
+  },
+  {
+    "questionNo": 6,
+    "question": "Which type of pronoun is 'Him'?",
+    "options": [
+      { "text": "Personal pronoun" },
+      { "text": "Possessive pronoun" },
+      { "text": "Neither" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 7,
+    "question": "Fill in the blank with the correct personal pronoun:<br> '___ am happy.'",
+    "options": [{ "text": "I" }, { "text": "Me" }, { "text": "My" }],
+    "answer": 0
+  },
+  {
+    "questionNo": 8,
+    "question": "Fill in the blank with the correct possessive pronoun:<br> 'The red ball is ___.'",
+    "options": [{ "text": "he" }, { "text": "him" }, { "text": "his" }],
+    "answer": 2
+  },
+  {
+    "questionNo": 9,
+    "question": "'Her' in 'This is her book' is which type of pronoun?",
+    "options": [
+      { "text": "Personal pronoun" },
+      { "text": "Possessive pronoun" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 10,
+    "question": "'My' is which type of pronoun?",
+    "options": [
+      { "text": "Personal pronoun" },
+      { "text": "Possessive pronoun" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 11,
+    "question": "Fill in the blank with the correct personal pronoun:<br> '___ are playing.'",
+    "options": [{ "text": "They" }, { "text": "Them" }, { "text": "Their" }],
+    "answer": 0
+  },
+  {
+    "questionNo": 12,
+    "question": "'It' is which type of pronoun?",
+    "options": [
+      { "text": "Personal pronoun" },
+      { "text": "Possessive pronoun" },
+      { "text": "Neither" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 13,
+    "question": "Fill in the blank with the correct possessive pronoun:<br> 'The cake is ___.'",
+    "options": [{ "text": "ours" }, { "text": "we" }],
+    "answer": 0
+  },
+  {
+    "questionNo": 14,
+    "question": "Which type of pronoun is 'I'?",
+    "options": [
+      { "text": "Personal pronoun" },
+      { "text": "Possessive pronoun" },
+      { "text": "Neither" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 15,
+    "question": "Fill in the blank with the correct personal pronoun:<br> 'Can ___ come to the party?'",
+    "options": [{ "text": "you" }, { "text": "your" }, { "text": "yours" }],
+    "answer": 0
+  },
+  {
+    "questionNo": 16,
+    "question": "'Your' is which type of pronoun?",
+    "options": [
+      { "text": "Personal pronoun" },
+      { "text": "Possessive pronoun" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 17,
+    "question": "___ is a good swimmer.",
+    "options": [{ "text": "His" }, { "text": "Him" }, { "text": "He" }],
+    "answer": 2
+  },
+  {
+    "questionNo": 18,
+    "question": "___ are very kind.",
+    "options": [{ "text": "You" }, { "text": "Your" }, { "text": "Yours" }],
+    "answer": 0
+  },
+  {
+    "questionNo": 19,
+    "question": "Choose the correct spelling:",
+    "options": [{ "text": "Children" }, { "text": "Cildren" }, { "text": "Chhildren" }],
+    "answer": 0
+  },
+  {
+    "questionNo": 20,
+    "question": "___ are going to the movies.",
+    "options": [{ "text": "We" }, { "text": "Us" }, { "text": "Our" }],
+    "answer": 0
+  },
+  {
+    "questionNo": 21,
+    "question": "What does the word 'lesson' mean?",
+    "options": [
+      { "text": "A game you play with friends" },
+      { "text": "A time when you learn something" },
+      { "text": "A type of food" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 22,
+    "question": "The word 'listen' means:",
+    "options": [
+      { "text": "To hear and pay attention" },
+      { "text": "To make a loud noise" },
+      { "text": "To speak quietly" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 23,
+    "question": "Choose the correct sentence using 'grin'.",
+    "options": [
+      { "text": "He had a big grin when he saw his birthday cake." },
+      { "text": "He grin loudly during class." },
+      { "text": "He grin at the noise outside." }
+    ],
+    "answer": 0
+  }
+]
+
+
+    }
+  ]
+}
